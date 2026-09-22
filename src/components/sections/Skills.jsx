@@ -35,7 +35,7 @@ export default function Skills() {
       <SectionHeader
         tag="Technical Skills"
         title="Skills & Technologies"
-        subtitle="Tools and technologies I work with daily"
+        subtitle="Development tools, programming languages, and teaching-related soft skills"
       />
 
       <div className="skills-grid">

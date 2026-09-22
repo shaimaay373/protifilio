@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiMapPin, FiDownload } from 'react-icons/fi';
+import { FiMapPin, FiGithub } from 'react-icons/fi';
 import { personalInfo, summary, highlights } from '../../data/portfolio';
 import LazyImage from '../ui/LazyImage';
 import ScrollReveal from '../ui/ScrollReveal';
@@ -12,7 +12,7 @@ export default function Hero() {
           {personalInfo.available && (
             <div className="hero-tag">
               <span className="hero-tag-dot" aria-hidden="true" />
-              Open to Internships &amp; Junior Roles
+              {personalInfo.availabilityLabel}
             </div>
           )}
 
@@ -43,6 +43,14 @@ export default function Hero() {
               View My Projects
             </motion.a>
             <motion.a
+              href="#services"
+              className="btn-outline"
+              whileHover={{ scale: 1.03, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+            >
+              Explore My Courses
+            </motion.a>
+            <motion.a
               href="#contact"
               className="btn-outline"
               whileHover={{ scale: 1.03, y: -2 }}
@@ -58,7 +66,7 @@ export default function Hero() {
               whileHover={{ scale: 1.03, y: -2 }}
               whileTap={{ scale: 0.98 }}
             >
-              <FiDownload aria-hidden="true" />
+              <FiGithub aria-hidden="true" />
               GitHub Profile
             </motion.a>
           </div>
@@ -77,13 +85,13 @@ export default function Hero() {
         </div>
 
         <div className="hero-stats">
-          {highlights.slice(0, 2).map((stat, i) => (
+          {highlights.map((stat, i) => (
             <motion.div
               key={stat.label}
               className="stat-card glass-card"
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.6 + i * 0.15 }}
+              transition={{ delay: 0.6 + i * 0.1 }}
             >
               <div className="stat-num">{stat.value}</div>
               <div className="stat-label">{stat.label}</div>

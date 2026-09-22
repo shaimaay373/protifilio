@@ -9,6 +9,7 @@ const Skills = lazy(() => import('./components/sections/Skills'));
 const Experience = lazy(() => import('./components/sections/Experience'));
 const EducationSection = lazy(() => import('./components/sections/Education'));
 const Certifications = lazy(() => import('./components/sections/Certifications'));
+const Services = lazy(() => import('./components/sections/Services'));
 const Projects = lazy(() => import('./components/sections/Projects'));
 const Contact = lazy(() => import('./components/sections/Contact'));
 
@@ -29,6 +30,7 @@ export default function App() {
           <Experience />
           <EducationSection />
           <Certifications />
+          <Services />
           <Projects />
           <Contact />
         </Suspense>

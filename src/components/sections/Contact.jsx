@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiMail, FiPhone, FiLinkedin, FiGithub, FiMapPin } from 'react-icons/fi';
+import { FiMail, FiPhone, FiLinkedin, FiGithub, FiMapPin, FiBookOpen, FiCode } from 'react-icons/fi';
 import { personalInfo } from '../../data/portfolio';
 import ScrollReveal from '../ui/ScrollReveal';
 import SectionHeader from '../ui/SectionHeader';
@@ -39,15 +39,36 @@ export default function Contact() {
       <SectionHeader
         tag="Contact"
         title="Let's Connect"
-        subtitle="Open to internships, junior developer roles, and collaboration"
+        subtitle="Development opportunities, programming courses, and collaborations"
       />
 
       <ScrollReveal>
         <div className="contact-card glass-card">
           <p className="contact-intro">
-            I'm actively seeking internship and junior full-stack developer opportunities. Whether
-            you have a role, a project idea, or just want to connect — I'd love to hear from you.
+            Whether you are looking for a junior full-stack developer, interested in programming
+            courses, or want to discuss a project or collaboration, feel free to get in touch.
           </p>
+
+          <div className="contact-cta-row">
+            <motion.a
+              href={`mailto:${personalInfo.email}?subject=Programming%20Courses%20Inquiry`}
+              className="btn-primary contact-cta-btn"
+              whileHover={{ scale: 1.03, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+            >
+              <FiBookOpen aria-hidden="true" />
+              Programming Courses
+            </motion.a>
+            <motion.a
+              href={`mailto:${personalInfo.email}?subject=Developer%20Opportunities`}
+              className="btn-outline contact-cta-btn"
+              whileHover={{ scale: 1.03, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+            >
+              <FiCode aria-hidden="true" />
+              Developer Opportunities
+            </motion.a>
+          </div>
 
           <p className="contact-location">
             <FiMapPin aria-hidden="true" />

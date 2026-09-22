@@ -2,8 +2,8 @@ export const personalInfo = {
   name: 'Shaimaa Yasser',
   firstName: 'Shaimaa',
   lastName: 'Yasser',
-  title: 'Junior Full-Stack Developer',
-  subtitle: 'MERN Stack Developer',
+  title: 'Full-Stack Developer',
+  subtitle: 'Programming & AI Instructor',
   location: 'Sohag, Egypt',
   phone: '+20 100 967 4380',
   email: 'shaimaay373@gmail.com',
@@ -11,10 +11,19 @@ export const personalInfo = {
   github: 'https://github.com/shaimaay373',
   profileImage: '/images/profile.png',
   available: true,
+  availabilityLabel: 'Full-Stack Developer & Programming Instructor',
 };
 
 export const summary =
-  'Detail-oriented Junior Full-Stack Developer skilled in MERN stack development, responsive web applications, backend APIs, authentication systems, and database management. Strong problem-solving, teamwork, communication, and fast-learning abilities with hands-on project experience.';
+  'Junior Full-Stack Developer and Programming & AI Instructor passionate about building modern web applications and simplifying programming and technology concepts for students.';
+
+export const aboutContent = [
+  'I am Shaimaa Yasser, a Junior Full-Stack Developer and Programming & AI Instructor with a Bachelor\'s degree in Business Information Systems.',
+  'I have practical experience building responsive and full-stack web applications using modern technologies such as React, Next.js, Node.js, Express.js, and MongoDB.',
+  'Alongside my development journey, I work as a programming instructor, teaching programming and technology to students from different age groups. I provide beginner-friendly programming courses for children and programming and AI courses for 1st and 2nd Baccalaureate students.',
+  'I enjoy simplifying technical concepts, creating interactive learning experiences, preparing educational materials, and helping students develop programming, computational thinking, and problem-solving skills.',
+  'My goal is to combine my software development background with education to make programming and technology easier and more practical for students.',
+];
 
 export const education = {
   institution: 'Faculty of Commerce – BIS Department',
@@ -28,6 +37,22 @@ export const education = {
 };
 
 export const experience = [
+  {
+    title: 'Programming & AI Instructor',
+    period: '2026 – Present',
+    type: 'Teaching',
+    description:
+      'Teaching programming and technology concepts to students through practical, interactive, and beginner-friendly learning experiences.',
+    responsibilities: [
+      'Teaching programming fundamentals to children.',
+      'Teaching programming and AI concepts to 1st and 2nd Baccalaureate students.',
+      'Explaining programming concepts in a simple and practical way.',
+      'Preparing lessons, presentations, worksheets, and interactive activities.',
+      'Helping students develop computational thinking and problem-solving skills.',
+      'Providing exercises, projects, and follow-up activities.',
+      'Supporting students in understanding programming concepts and preparing for assessments.',
+    ],
+  },
   {
     title: 'ITI Assiut Branch (ICC)',
     period: 'Jan 2026 – Jun 2026',
@@ -74,19 +99,19 @@ export const skillCategories = [
     skills: ['MongoDB'],
   },
   {
-    title: 'Tools',
-    icon: 'tools',
-    skills: ['Git', 'GitHub', 'GraphQL'],
-  },
-  {
     title: 'Programming',
     icon: 'code',
     skills: ['C++'],
   },
   {
+    title: 'Tools',
+    icon: 'tools',
+    skills: ['Git', 'GitHub', 'GraphQL'],
+  },
+  {
     title: 'Soft Skills',
     icon: 'soft',
-    skills: ['Communication', 'Presentation', 'Problem Solving', 'Team Building'],
+    skills: ['Communication', 'Presentation', 'Problem Solving', 'Team Building', 'Teaching'],
   },
   {
     title: 'Languages',
@@ -94,6 +119,75 @@ export const skillCategories = [
     skills: ['Arabic (Native)', 'English'],
   },
 ];
+
+export const services = [
+  {
+    id: 'children',
+    title: 'Programming for Children',
+    icon: 'children',
+    description:
+      'Beginner-friendly programming courses designed to introduce children to programming, logical thinking, problem solving, and computational thinking through practical and interactive activities.',
+    features: [
+      'Programming Fundamentals',
+      'Logical Thinking',
+      'Problem Solving',
+      'Interactive Activities',
+      'Beginner-Friendly Learning',
+    ],
+  },
+  {
+    id: 'first-bac',
+    title: '1st Baccalaureate Programming',
+    icon: 'bac1',
+    description:
+      'Programming courses for 1st Baccalaureate students, starting from the fundamentals and focusing on understanding programming concepts through practical exercises and problem solving.',
+    features: [
+      'Programming Fundamentals',
+      'JavaScript Basics',
+      'Practical Exercises',
+      'Problem Solving',
+      'Exam Preparation',
+      'Student Follow-up',
+    ],
+  },
+  {
+    id: 'second-bac',
+    title: '2nd Baccalaureate Programming & AI',
+    icon: 'bac2',
+    description:
+      'Programming and Artificial Intelligence courses for 2nd Baccalaureate students, with a focus on understanding concepts, practical activities, questions, and preparation.',
+    features: [
+      'Programming Concepts',
+      'Artificial Intelligence Fundamentals',
+      'Machine Learning Concepts',
+      'Practical Activities',
+      'Questions & Exercises',
+      'Exam Preparation',
+      'Student Follow-up',
+    ],
+  },
+  {
+    id: 'private',
+    title: 'Private / Online Programming Courses',
+    icon: 'online',
+    description:
+      "Personalized programming learning support and online courses designed according to the student's level and learning needs.",
+    features: [
+      'Beginner Level',
+      'Programming Fundamentals',
+      'Practical Exercises',
+      'Online Learning',
+      'Follow-up',
+    ],
+  },
+];
+
+export const teachingHighlight = {
+  title: 'Learn Programming with Miss Shaimaa',
+  text: 'Practical and simplified programming learning for students who want to understand technology, build their skills, and improve their problem-solving abilities.',
+  cta: 'Contact Me About Courses',
+  href: '#contact',
+};
 
 export const projects = [
   {
@@ -198,13 +292,14 @@ export const navLinks = [
   { href: '#experience', label: 'Experience' },
   { href: '#education', label: 'Education' },
   { href: '#certifications', label: 'Certifications' },
+  { href: '#services', label: 'Services' },
   { href: '#projects', label: 'Projects' },
   { href: '#contact', label: 'Contact' },
 ];
 
 export const highlights = [
   { value: '6+', label: 'Projects Built' },
-  { value: 'MERN', label: 'Stack Focus' },
-  { value: '2025', label: 'BIS Graduate' },
-  { value: 'ITI', label: 'ICC Trainee' },
+  { value: 'MERN', label: 'Stack' },
+  { value: 'Programming', label: 'Instructor' },
+  { value: 'BIS', label: 'Graduate' },
 ];

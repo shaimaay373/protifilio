@@ -1,4 +1,4 @@
-import { personalInfo, summary, highlights, skillCategories } from '../../data/portfolio';
+import { personalInfo, aboutContent, highlights, skillCategories } from '../../data/portfolio';
 import LazyImage from '../ui/LazyImage';
 import ScrollReveal from '../ui/ScrollReveal';
 import SectionHeader from '../ui/SectionHeader';
@@ -11,7 +11,11 @@ export default function About() {
 
   return (
     <section id="about" className="section section-alt">
-      <SectionHeader tag="About Me" title="Who I Am" subtitle="Passionate about building meaningful web experiences" />
+      <SectionHeader
+        tag="About Me"
+        title="About Me"
+        subtitle="Developer, Instructor, and Technology Enthusiast"
+      />
 
       <div className="about-grid">
         <ScrollReveal className="about-photo-wrap">
@@ -29,16 +33,9 @@ export default function About() {
         </ScrollReveal>
 
         <ScrollReveal delay={0.15} className="about-text">
-          <p>{summary}</p>
-          <p>
-            I specialize in building full-stack applications with the MERN stack — from responsive
-            frontends with React and Next.js to secure REST APIs with Node.js, Express, and MongoDB.
-            I enjoy turning ideas into polished, user-friendly products.
-          </p>
-          <p>
-            Currently training at ITI Assiut (ICC) and continuously expanding my skills through
-            hands-on projects, teamwork, and real-world problem solving.
-          </p>
+          {aboutContent.map((paragraph) => (
+            <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+          ))}
 
           <div className="skills-list">
             {topSkills.map((skill) => (

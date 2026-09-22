@@ -10,7 +10,7 @@ const sectionIds = navLinks.map((link) => link.href.slice(1));
 
 export default function Navbar() {
   const activeSection = useActiveSection(sectionIds);
-  const isMobile = useMediaQuery('(max-width: 768px)');
+  const isMobile = useMediaQuery('(max-width: 1100px)');
   const [menuOpen, setMenuOpen] = useState(false);
 
   const handleNavClick = () => setMenuOpen(false);
