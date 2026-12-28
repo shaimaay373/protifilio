@@ -2,36 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Shaimaa Yasser | Full-Stack Developer & Programming Instructor</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Shaimaa Yasser is a Junior Full-Stack Developer and Programming & AI Instructor from Sohag, Egypt, specializing in MERN Stack development and programming education for children and Baccalaureate students."
-    />
-    <meta
-      name="keywords"
-      content="Shaimaa Yasser, Full-Stack Developer, Programming Instructor, AI Instructor, MERN Stack, React Developer, Node.js, MongoDB, Programming Courses, Egypt, Sohag"
-    />
-    <meta name="author" content="Shaimaa Yasser" />
-    <meta property="og:title" content="Shaimaa Yasser | Full-Stack Developer & Programming Instructor" />
-    <meta
-      property="og:description"
-      content="Junior Full-Stack Developer and Programming & AI Instructor specializing in MERN Stack development and programming education for children and Baccalaureate students."
-    />
+    <meta name="description" content="Shaimaa Yasser is a full-stack developer (React, Node.js, MongoDB) and programming and AI instructor from Sohag, Egypt. See her projects and courses." />
+    <meta name="claude:search" content="Portfolio of Shaimaa Yasser, a full-stack developer and programming and AI instructor from Sohag, Egypt. Shows her projects with screenshots, programming courses, skills, training and contact links, in Arabic and English. Purple design with dark and light modes." />
+    <link rel="canonical" href="https://protifilio-eight.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/images/profile.png" />
+    <meta property="og:url" content="https://protifilio-eight.vercel.app/" />
+    <meta property="og:title" content="Shaimaa Yasser | Full-Stack Developer & Programming Instructor" />
+    <meta property="og:description" content="Web projects with React and Node.js, and programming and AI courses for school students." />
+    <meta property="og:image" content="https://protifilio-eight.vercel.app/images/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <title>Shaimaa Yasser | Full-Stack Developer & Programming Instructor</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Shaimaa Yasser","alternateName":"شيماء ياسر","jobTitle":["Full-Stack Developer","Instructor of Programming & AI"],"url":"https://protifilio-eight.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Sohag","addressCountry":"EG"},"sameAs":["https://github.com/shaimaay373","https://www.linkedin.com/in/shaimaa-yasser-45859a277"]}
+    </script>
     <script>
+      /* اختيار الزائر المحفوظ، أو لغة متصفحه، قبل ما الصفحة ترسم */
       (function () {
-        var t = localStorage.getItem('theme') || 'dark';
-        document.documentElement.setAttribute('data-theme', t);
+        var r = document.documentElement, g = function (k) { try { return localStorage.getItem(k) } catch (e) { return null } };
+        r.dataset.mode = g('sy-mode') || 'dark';
+        var l = g('sy-lang') || (/^ar/i.test(navigator.language) ? 'ar' : 'en');
+        r.lang = l; r.dir = l === 'ar' ? 'rtl' : 'ltr';
       })();
     </script>
   </head>

@@ -1,69 +1,22 @@
-# Shaimaa Yasser — Portfolio
+# Shaimaa Yasser, Portfolio
 
-Modern, recruiter-friendly portfolio built with **React**, **Vite**, and **Framer Motion**. Showcases MERN stack projects, experience, education, and contact information.
-
-## Features
-
-- Premium glassmorphism UI with dark/light mode
-- Framer Motion scroll animations
-- Lazy-loaded images with skeleton placeholders
-- Project cards with image gallery support
-- Code-split sections for performance
-- Fully responsive, mobile-first design
-- SEO meta tags
-
-## Quick Start
+Portfolio in Arabic and English, built with React, Vite and Framer Motion.
+Live: https://protifilio-eight.vercel.app
 
 ```bash
 npm install
-npm run dev
+npm run dev      # http://localhost:5173
+npm run build    # dist/
 ```
 
-Open [http://localhost:5173](http://localhost:5173)
+## تعديل المحتوى
+كل النصوص والمشاريع والكورسات في `src/data/portfolio.js`، وكل نص نسختين: `['English', 'عربي']`.
 
-## Production Build
+- **مشروع جديد:** ضيفيه في `projects`، وصوره في `public/images/projects/اسم-المشروع/` بصيغة webp. `demo` لينك الموقع و`github` لينك الكود، واللي مش موجود ما تكتبيهوش.
+- **منصة المعرفة:** لما تترفع، احذفي سطر `status` وضيفي `demo: 'لينك المنصة'`.
+- **صورة المشاركة** اللي بتظهر على واتساب وLinkedIn: `public/images/share.jpg`.
 
-```bash
-npm run build
-npm run preview
-```
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── layout/       # Navbar, Footer, Background
-│   ├── sections/     # Hero, About, Skills, etc.
-│   └── ui/           # Reusable UI components
-├── data/
-│   └── portfolio.js  # All portfolio content (edit here)
-├── hooks/            # useTheme, useActiveSection
-└── styles/
-    └── globals.css
-public/
-└── images/
-    ├── profile.png
-    └── projects/     # Add project screenshots here
-```
-
-## Adding Project Screenshots
-
-1. Add images to `public/images/projects/` (e.g. `online-courses-1.png`)
-2. Update `src/data/portfolio.js`:
-
-```js
-{
-  id: 'online-courses',
-  images: ['/images/projects/online-courses-1.png', '/images/projects/online-courses-2.png'],
-  // ...
-}
-```
-
-## Deploy
-
-Deploy the `dist/` folder to Vercel, Netlify, or GitHub Pages.
-
----
-
-Built by **Shaimaa Yasser** — Junior Full-Stack Developer | MERN Stack
+## الملفات
+- `src/components/` الأقسام: Navbar, Hero, Projects, Sections (الكورسات، المهارات، المسيرة، التواصل)
+- `src/ui.jsx` اللغة والوضع الفاتح والغامق
+- `src/styles/globals.css` الألوان والستايل
