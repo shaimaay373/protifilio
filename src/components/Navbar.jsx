@@ -22,7 +22,7 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="wrap">
-        <a href="#top" className="logo" onClick={() => setOpen(false)}>{t(me.name)}</a>
+        <a href="#top" className="logo" onClick={() => setOpen(false)}><img src="images/logo.webp" width="48" height="48" alt="" />{t(me.name)}</a>
         <nav id="menu" className={open ? 'open' : ''} aria-label={t(ui.menu)}>
           {ui.nav.map(([id, label]) => <a key={id} href={`#${id}`} aria-current={active === id ? 'true' : undefined} onClick={() => setOpen(false)}>{t(label)}</a>)}
         </nav>
