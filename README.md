@@ -18,5 +18,6 @@ npm run build    # dist/
 
 ## الملفات
 - `src/components/` الأقسام: Navbar, Hero, Projects, Sections (الكورسات، المهارات، المسيرة، التواصل)
+- `src/fx.jsx` كل حركات الـ 3D (الأيقونات اللي بتلف، كورة المهارات، الموجة، المكعبات، ميل الكروت)، و`src/scroll.js` السكرول الناعم
 - `src/ui.jsx` اللغة والوضع الفاتح والغامق
 - `src/styles/globals.css` الألوان والستايل

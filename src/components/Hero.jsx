@@ -2,17 +2,20 @@ import { motion } from 'framer-motion';
 import { FiArrowDown, FiGithub, FiLinkedin, FiMail, FiMapPin } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import { facts, me, ui } from '../data/portfolio';
+import { Orbit, Rise, Wave, useParallax } from '../fx';
 import { Ext, useUI, wa } from '../ui';
 
-const up = (delay) => ({ initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] } });
+const up = (delay) => ({ initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay: delay + 0.35, ease: [0.22, 1, 0.36, 1] } });
 
 export default function Hero() {
   const { t } = useUI();
+  const ref = useParallax();
   return (
-    <section id="top" className="hero">
+    <section id="top" className="hero" ref={ref}>
+      <Wave />
       <div className="wrap hero-grid">
         <div className="hero-text">
-          <motion.h1 {...up(0)}>{t(me.name)}</motion.h1>
+          <h1><Rise text={t(me.name)} letters /></h1>
           <motion.p className="roles" {...up(0.08)}>{t(me.roles).map((r) => <span key={r}>{r}</span>)}</motion.p>
           <motion.p className="intro" {...up(0.16)}>{t(me.intro)}</motion.p>
           <motion.div className="row" {...up(0.24)}>
@@ -26,7 +29,8 @@ export default function Hero() {
             <a href={`mailto:${me.email}`}><FiMail aria-hidden="true" />{t(ui.email)}</a>
           </motion.div>
         </div>
-        <motion.div className="portrait" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
+        <motion.div className="portrait" initial={{ opacity: 0, y: 90, rotateY: -35, transformPerspective: 1000 }} animate={{ opacity: 1, y: 0, rotateY: 0, transformPerspective: 1000 }} transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}>
+          <Orbit />
           <img src="images/shaimaa.webp" width="536" height="820" alt={t(ui.photo)} fetchPriority="high" />
         </motion.div>
       </div>
