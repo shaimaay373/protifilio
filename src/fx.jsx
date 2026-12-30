@@ -28,13 +28,13 @@ export function Progress() {
   return <motion.div className="progress" aria-hidden="true" style={{ scaleX: useSpring(scrollYProgress, { stiffness: 120, damping: 28 }) }} />;
 }
 
-/* عنوان كلماته بتقوم من تحت. الاسم بالإنجليزي بيتقسم حروف، والعربي كلمات عشان الحروف متوصلة */
+/* عنوان بيقوم من تحت كلمة كلمة، ومع letters حرف حرف */
 export function Rise({ text, letters = false, delay = 0, inView = false }) {
-  const parts = letters && !/[\u0600-\u06ff]/.test(text) ? text.split(' ').map((w) => [...w]) : text.split(' ').map((w) => [w]);
+  const parts = letters ? text.split(' ').map((w) => [...w]) : text.split(' ').map((w) => [w]);
   const to = { opacity: 1, y: 0, rotateX: 0 };
   let n = 0;
   return (
-    <span key={text}>
+    <span>
       <span className="sr">{text}</span>
       <span aria-hidden="true">
         {parts.map((w, i) => (
@@ -125,7 +125,7 @@ export function Orbit() {
   useLoop(ref, (box) => {
     const items = [...box.children];
     let rx = 0, ry = 0;
-    const size = () => { const w = box.clientWidth; rx = Math.min(w * 0.8, document.documentElement.clientWidth / 2 - 34); ry = w * 0.17; };
+    const size = () => { const w = box.clientWidth; const v = document.documentElement.clientWidth; rx = Math.min(w * (v > 720 && v < 1100 ? 0.56 : 0.8), v / 2 - 34); ry = w * 0.17; };
     size();
     addEventListener('resize', size);
     return {
@@ -173,12 +173,12 @@ export function Sphere({ words }) {
       stop() { ro.disconnect(); ev.forEach(([n, f]) => box.removeEventListener(n, f)); },
     };
   }, [words.join()]);
-  return <div ref={ref} className="sphere" aria-hidden="true" dir="ltr">{words.map((w) => <span key={w}>{w}</span>)}</div>;
+  return <div ref={ref} className="sphere" aria-hidden="true">{words.map((w) => <span key={w}>{w}</span>)}</div>;
 }
 
 /* مكعبات كود بتلف في الخلفية */
 const FACES = ['</>', '{ }', 'SY', '( )', '=>', '#'];
-export const Cubes = () => <div className="cubes" aria-hidden="true">{[0, 1, 2, 3].map((n) => <div key={n} className={`cube c${n}`}>{FACES.map((f) => <b key={f} dir="ltr">{f}</b>)}</div>)}</div>;
+export const Cubes = () => <div className="cubes" aria-hidden="true">{[0, 1, 2, 3].map((n) => <div key={n} className={`cube c${n}`}>{FACES.map((f) => <b key={f}>{f}</b>)}</div>)}</div>;
 
 /* الصورة بتتحرك مع الماوس بعمق */
 export function useParallax() {

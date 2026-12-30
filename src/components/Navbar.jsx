@@ -4,7 +4,7 @@ import { me, ui } from '../data/portfolio';
 import { useUI } from '../ui';
 
 export default function Navbar() {
-  const { t, lang, mode, toggleLang, toggleMode } = useUI();
+  const { mode, toggleMode } = useUI();
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
 
@@ -22,13 +22,12 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="wrap">
-        <a href="#top" className="logo" onClick={() => setOpen(false)}><img src="images/logo.webp" width="48" height="48" alt="" />{t(me.name)}</a>
-        <nav id="menu" className={open ? 'open' : ''} aria-label={t(ui.menu)}>
-          {ui.nav.map(([id, label]) => <a key={id} href={`#${id}`} aria-current={active === id ? 'true' : undefined} onClick={() => setOpen(false)}>{t(label)}</a>)}
+        <a href="#top" className="logo" onClick={() => setOpen(false)}><img src="images/logo.webp" width="48" height="48" alt="" />{me.name}</a>
+        <nav id="menu" className={open ? 'open' : ''} aria-label={ui.menu}>
+          {ui.nav.map(([id, label]) => <a key={id} href={`#${id}`} aria-current={active === id ? 'true' : undefined} onClick={() => setOpen(false)}>{label}</a>)}
         </nav>
-        <button type="button" className="icon" onClick={toggleMode} aria-label={t(mode === 'dark' ? ui.light : ui.dark)} title={t(mode === 'dark' ? ui.light : ui.dark)}>{mode === 'dark' ? <FiSun /> : <FiMoon />}</button>
-        <button type="button" className="icon lang" onClick={toggleLang} lang={lang === 'ar' ? 'en' : 'ar'} aria-label={lang === 'ar' ? 'Switch to English' : 'التحويل للعربية'}>{lang === 'ar' ? 'EN' : 'ع'}</button>
-        <button type="button" className="icon burger" onClick={() => setOpen(!open)} aria-label={t(ui.menu)} aria-expanded={open} aria-controls="menu">{open ? <FiX /> : <FiMenu />}</button>
+        <button type="button" className="icon" onClick={toggleMode} aria-label={mode === 'dark' ? ui.light : ui.dark} title={mode === 'dark' ? ui.light : ui.dark}>{mode === 'dark' ? <FiSun /> : <FiMoon />}</button>
+        <button type="button" className="icon burger" onClick={() => setOpen(!open)} aria-label={ui.menu} aria-expanded={open} aria-controls="menu">{open ? <FiX /> : <FiMenu />}</button>
       </div>
     </header>
   );
