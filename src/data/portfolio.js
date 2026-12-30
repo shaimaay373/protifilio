@@ -72,7 +72,7 @@ export const projects = [
 
 /* مشاريع أصغر، بتظهر كقايمة */
 export const more = [
-  { title: ['Stylish E-Commerce', 'Stylish'], text: 'Full-stack store with sign-in, a product catalogue and a cart.', tech: 'React, Node.js, Express, MongoDB', github: gh('stylish-ecommerce') },
+  { title: 'Stylish E-Commerce', text: 'Full-stack store with sign-in, a product catalogue and a cart.', tech: 'React, Node.js, Express, MongoDB', github: gh('stylish-ecommerce') },
   { title: 'Hosto', text: 'Responsive landing page for a hosting company.', tech: 'HTML, CSS, Bootstrap', github: gh('Hosto'), demo: 'https://shaimaay373.github.io/Hosto/' },
   { title: 'Beauty Products Manager', text: 'Add, view and delete products through an API.', tech: 'JavaScript, HTML, CSS', github: gh('item-lister') },
 ];
